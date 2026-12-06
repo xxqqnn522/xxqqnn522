@@ -4,6 +4,8 @@
 
 [公开简历 PDF](./resume.pdf) · [图片版](./resume.png) · [学校邮箱](mailto:qnxu522@whu.edu.cn)
 
+**向往的研究方向**　机器学习与大模型算法，关注计算机视觉（CV）、搜索／广告／推荐（搜广推）、生成式人工智能（AIGC）和自然语言处理（NLP）。
+
 ## 代表作品
 
 | 作品 | 做了什么 |
@@ -20,4 +22,4 @@
 
 ## 其他作品
 
-[奶娃跳一跳](https://xxqqnn522.github.io/git/milk-jump/) · [蓝湾疾驰](https://github.com/xxqqnn522/water-racing-3d)
+[跳一跳](https://xxqqnn522.github.io/git/milk-jump/) · [蓝湾疾驰](https://github.com/xxqqnn522/water-racing-3d)
