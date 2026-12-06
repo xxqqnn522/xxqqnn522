@@ -10,7 +10,7 @@
 
 | 作品 | 做了什么 |
 | --- | --- |
-| [智策数知](https://github.com/xxqqnn522/knowledge-dashboard) | 用 Python 和 SQLite 汇总多平台内容数据，呈现热度趋势、评论情感和选题推荐。 |
+| [智策数知](https://github.com/xxqqnn522/knowledge-dashboard) | 用 Python 采集五个平台的公开内容数据，对热度做归一化和加权汇总，以 SQLite 保存历史快照，用交互看板呈现趋势、评论情感和选题推荐。 |
 | [晶体模型实验室](https://github.com/xxqqnn522/crystal-model-lab) | 用网页展示可旋转、可分步搭建的三维晶胞。 |
 | [观象](https://github.com/xxqqnn522/guanxiang) | 可在网页上浏览六十四卦的卦象与解读。 |
 
