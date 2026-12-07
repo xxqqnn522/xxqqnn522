@@ -16,7 +16,7 @@
 
 ## 我怎么做项目
 
-我使用 Codex 和 Antigravity 拆解需求、写清验收条件，再用日志和浏览器实测迭代。遇到重复的任务，会选用或自定义智能体 Skills，把步骤整理成可复用的工作流程。
+我用 Codex 和 Antigravity 拆解最小可用版本（MVP），用结构化提示词明确技术约束和验收条件。对重复任务，我会选用或自定义智能体 Skills，再结合报错日志、串口输出、浏览器实测或设备读数验证改动。
 
 常用工具包括 C++、Python、Git / GitHub、SQLite、Supabase、Three.js 和 Blender。
 
